@@ -1,0 +1,42 @@
+[
+    {
+        "input": "What is the capital of France?",
+        "expected_output": "The capital of France is Paris."
+    },
+    {
+        "input": "Explain gravity to a 5-year-old.",
+        "expected_output": "Gravity is the force that pulls things down towards the ground."
+    },
+    {
+        "input": "Who won the Men's Cricket World Cup in 2011?",
+        "expected_output": "India won the Men's Cricket World Cup in 2011."
+    },
+    {
+        "input": "What is the largest mammal?",
+        "expected_output": "The largest mammal is the blue whale."
+    },
+    {
+        "input": "How do you make a paper airplane?",
+        "expected_output": "To make a paper airplane, fold a piece of paper in half, then fold the top corners to the center, and finally fold the wings down."
+    },
+    {
+        "input": "What is the process of photosynthesis?",
+        "expected_output": "Photosynthesis is the process by which green plants and some other organisms use sunlight to synthesize foods from carbon dioxide and water."
+    },
+    {
+        "input": "Who is the current President of the United States?",
+        "expected_output": "As of 2024, the current President of the United States is Donald Trump."
+    },
+    {
+        "input": "What is the formula for calculating the area of a circle?",
+        "expected_output": "The formula for calculating the area of a circle is A = πr²."
+    },
+    {
+        "input": "When did the movie 'Inception' release?",
+        "expected_output": "The movie 'Inception' was released in 2010."
+    },
+    {
+        "input": "Which fruit is known as the 'king of fruits'?",
+        "expected_output": "The mango is known as the 'king of fruits'."
+    }
+]

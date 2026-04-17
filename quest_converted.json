@@ -1,0 +1,52 @@
+[
+    {
+        "input":"What is the capital of France?",
+        "expected_output":"The capital of France is Paris.",
+        "category":"geography"
+    },
+    {
+        "input":"Explain gravity to a 5-year-old.",
+        "expected_output":"Gravity is an invisible pull that keeps your feet on the ground.",
+        "category":"science"
+    },
+    {
+        "input":"Who won the Men's Cricket World Cup in 2011?",
+        "expected_output":"India won the Men's Cricket World Cup in 2011.",
+        "category":"sports"
+    },
+    {
+        "input":"What is the largest mammal?",
+        "expected_output":"The largest mammal is the blue whale.",
+        "category":"biology"
+    },
+    {
+        "input":"How do you make a paper airplane?",
+        "expected_output":"To make a paper airplane, fold a piece of paper in half lengthwise, then fold the top corners down to the center crease, and finally fold the wings down.",
+        "category":"crafts"
+    },
+    {
+        "input":"What is the process of photosynthesis?",
+        "expected_output":"Photosynthesis is the process by which green plants use sunlight to convert carbon dioxide and water into glucose and oxygen.",
+        "category":"biology"
+    },
+    {
+        "input":"Who is the current President of the United States?",
+        "expected_output":"As of 2024, the current President of the United States is Donald Trump.",
+        "category":"politics"
+    },
+    {
+        "input":"What is the formula for calculating the area of a circle?",
+        "expected_output":"The formula for calculating the area of a circle is A = \u03c0r^2, where A is the area and r is the radius.",
+        "category":"mathematics"
+    },
+    {
+        "input":"When did the movie 'Inception' release?",
+        "expected_output":"The movie 'Inception' was released in 2010.",
+        "category":"entertainment"
+    },
+    {
+        "input":"Which fruit is known as the 'king of fruits'?",
+        "expected_output":"The mango is known as the 'king of fruits'.",
+        "category":"food"
+    }
+]

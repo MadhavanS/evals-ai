@@ -1,0 +1,11 @@
+input|expected_output|category
+"What is the capital of France?"| "The capital of France is Paris."| "geography"
+"Explain gravity to a 5-year-old."| "Gravity is an invisible pull that keeps your feet on the ground."| "science"
+"Who won the Men's Cricket World Cup in 2011?"| "India won the Men's Cricket World Cup in 2011."| "sports"
+"What is the largest mammal?"| "The largest mammal is the blue whale."| "biology"
+"How do you make a paper airplane?"| "To make a paper airplane, fold a piece of paper in half lengthwise, then fold the top corners down to the center crease, and finally fold the wings down."| "crafts"
+"What is the process of photosynthesis?"| "Photosynthesis is the process by which green plants use sunlight to convert carbon dioxide and water into glucose and oxygen."| "biology"
+"Who is the current President of the United States?"| "As of 2024, the current President of the United States is Donald Trump."| "politics"
+"What is the formula for calculating the area of a circle?"| "The formula for calculating the area of a circle is A = πr^2, where A is the area and r is the radius."| "mathematics"
+"When did the movie 'Inception' release?"| "The movie 'Inception' was released in 2010."| "entertainment"
+"Which fruit is known as the 'king of fruits'?"| "The mango is known as the 'king of fruits'."| "food"
